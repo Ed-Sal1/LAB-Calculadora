@@ -18,12 +18,21 @@ let resultadoRes = num1 - num2
 return resultadoRes
 }
 
-let operacion = prompt("Ingresa que tipo de operacion deseas realizar: ", "Division, Multiplicacion, Suma, Resta")
+let operacion = prompt("Ingresa que tipo de operacion deseas realizar: ", "division, multiplicacion, suma, resta")
 
 let num1 = parseFloat(prompt("Ingresa el primer nuemero"))
 let num2 = parseFloat(prompt("Ingresa el segundo numero"))
 
-if (operacion === "Multiplicacion"){
-    multiplicar
-console.log ("El restultado de la multiplicacion es" + resultadoMult)
+if (operacion === "multiplicacion"){
+    console.log("El produtco es: " + multiplicar(num1 ,num2))
 }
+else if (operacion === "divison"){
+    console.log("El cociente es: " + division(num1 , num2))
+}
+else if (operacion === "suma"){
+    console.log("La suma es: " + sumar(num1 , num2))
+}
+else if (operacion === "resta"){
+    console.log("La resta es: " + resta(num1 , num2))
+}
+else (console.log("Revisa que hayas escrito bien la operacion como se indica en los ejemplos (División, Multiplicación, Suma, Resta)"))
